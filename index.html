@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tuba ile Evimde Yemek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><img src="./assets/logo.png" alt="Yemeğim Evimde" /><span>Tuba ile Evimde Yemek</span></a>
+    <nav>
+      <a class="active" href="#">Ana Sayfa</a>
+      <a href="#packages">Paketler</a>
+      <a href="#weekly-menu">Haftalık Menü</a>
+      <a href="#services">Hizmetlerimiz</a>
+      <a href="#contact">İletişim</a>
+    </nav>
+    <div class="header-actions">
+      <button class="round" id="languageToggle">TR</button>
+      <button class="account" id="accountButton">Hesabım</button>
+      <button class="cart" id="cartButton">Sepet <b id="cartCount">0</b></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="script">Sizin mutfağınız,</p>
+        <h1>Bizim özenimizle<br /><em>ev yapımı yemekler.</em></h1>
+        <p>Tuba’nın özenli ellerinde günlük ev yemekleri, haftalık hazırlıklar, özel sofra siparişleri ve davet menüleriniz için hizmet veriyorum. Gölbaşı ve Dikmen çevresinde randevu ile evinize giderek hazırlıyorum.</p>
+        <a class="gold-button" href="#packages">Hizmetlerimizi Keşfedin</a>
+      </div>
+      <div class="hero-image">
+        <img src="./assets/hero-menu.png" alt="Ev yapımı yemekler" />
+        <div class="fresh-seal">Günlük<br /><strong>taze</strong></div>
+      </div>
+    </section>
+
+    <section class="packages" id="packages">
+      <div class="packages-heading">
+        <p>Paket Seçenekleri</p>
+        <h2>İhtiyacınıza Uygun Sofra</h2>
+      </div>
+      <div class="package-card">
+        <div class="package-title"><h2>Standart Paket</h2><strong>2.000 ₺</strong></div>
+        <img src="./assets/standart-paket.png" alt="Standart paket: Mercimek çorbası, etli patates yemeği, pirinç pilavı ve zeytinyağlı taze fasulye" />
+        <p class="capacity">3–3,5 saat · 4 kişiye kadar · Malzemeler müşteriye ait</p>
+        <h3>Hazırlanacaklar</h3>
+        <ul><li>1 çeşit çorba</li><li>1 çeşit ana yemek</li><li>1 çeşit pilav veya makarna</li><li>1 çeşit zeytinyağlı veya sebze yemeği</li></ul>
+        <h3>Örnek menü</h3>
+        <p>Mercimek çorbası · Etli patates yemeği · Pirinç pilavı · Zeytinyağlı taze fasulye</p>
+        <button class="add-package" data-package="Standart Paket" data-price="2000">Sepete ekle</button>
+      </div>
+      <div class="package-card featured">
+        <div class="ribbon">En Çok Tercih Edilen</div>
+        <div class="package-title"><h2>Bereketli Paket</h2><strong>3.000 ₺</strong></div>
+        <img src="./assets/bereketli-paket.png" alt="Bereketli paket: Tavuk suyu çorbası, fırında köfte, tavuklu mantarlı sote, şehriyeli pirinç pilavı, zeytinyağlı yaprak sarma ve mevsim salatası" />
+        <p class="capacity">4–5 saat · 4 kişiye kadar · Malzemeler müşteriye ait</p>
+        <h3>Hazırlanacaklar</h3>
+        <ul><li>1 çeşit çorba</li><li>2 çeşit ana yemek</li><li>1 çeşit pilav veya makarna</li><li>1 çeşit zeytinyağlı veya meze</li><li>1 çeşit salata</li></ul>
+        <h3>Örnek menü</h3>
+        <p>Tavuk suyu çorbası · Fırında köfte · Tavuklu mantarlı sote · Şehriyeli pirinç pilavı · Zeytinyağlı yaprak sarma · Mevsim salatası</p>
+        <button class="add-package" data-package="Bereketli Paket" data-price="3000">Sepete ekle</button>
+      </div>
+      <div class="package-card">
+        <div class="package-title"><h2>Premium Paket</h2><strong>4.000 ₺</strong></div>
+        <img src="./assets/premium-paket.png" alt="Premium paket: Kremalı mantar çorbası, fırında soslu dana rosto, tavuklu mantarlı sote, iç pilav, zeytinyağlı enginar ve mevsim salatası" />
+        <p class="capacity">5–6 saat · 4 kişiye kadar · Malzemeler müşteriye ait</p>
+        <h3>Hazırlanacaklar</h3>
+        <ul><li>1 çeşit özel çorba</li><li>2 çeşit ana yemek</li><li>2 çeşit yardımcı yemek</li><li>2 çeşit zeytinyağlı veya meze</li><li>1 çeşit salata</li></ul>
+        <h3>Örnek menü</h3>
+        <p>Kremalı mantar çorbası · Fırında soslu dana rosto · Tavuklu mantarlı sote · İç pilav · Zeytinyağlı enginar · Mevsim salatası</p>
+        <button class="add-package" data-package="Premium Paket" data-price="4000">Sepete ekle</button>
+      </div>
+    </section>
+
+    <section class="weekly" id="weekly-menu">
+      <div class="weekly-heading">
+        <div><p>HIZLI PLAN</p><h2>Örnek Haftalık Menü</h2></div>
+        <span>Haftalık menüye göz atın</span>
+      </div>
+      <div class="menu-grid">
+        <article><img src="./assets/menu1.png" alt="Pazartesi menüsü" /><h3>Pazartesi</h3><p>Köfte patates · Pirinç pilavı · Mercimek çorbası</p></article>
+        <article><img src="./assets/menu2.png" alt="Salı menüsü" /><h3>Salı</h3><p>Tavuk sote · Bulgur pilavı · Taze fasulye</p></article>
+        <article><img src="./assets/menu3.png" alt="Çarşamba menüsü" /><h3>Çarşamba</h3><p>Kabak dolması · Yoğurtlu çorba · Zeytinyağlı bar bunya</p></article>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="service-list">
+        <h2>Hizmetlerimiz</h2>
+        <ul>
+          <li><b>✓</b> <strong>Evinizde günlük yemek hazırlığı:</strong> randevu alınır, menü müşteriye göre belirlenir ve hijyen kurallarına uygun hazırlanır.</li>
+          <li><b>✓</b> <strong>Haftalık yemek hazırlığı:</strong> birkaç günün menüsü planlanır, porsiyonlama ve saklama düzeni sağlanır.</li>
+          <li><b>✓</b> <strong>Ailelere özel paketler:</strong> kişi sayısı, bütçe ve yemek tercihlerinize göre Standart, Bereketli veya Premium seçenekler sunulur.</li>
+          <li><b>✓</b> <strong>Özel siparişler:</strong> özellikle yaprak sarma siparişi alınır; porsiyon ve sunum talebe göre planlanır.</li>
+          <li><b>✓</b> <strong>Davet ve misafir sofraları:</strong> menü planlaması, hazırlık ve istenirse sofrada servis desteği yapılır.</li>
+        </ul>
+        <div class="service-area">Hizmet bölgesi: Gölbaşı · Dikmen ve yakın çevre</div>
+      </div>
+      <div class="service-quote"><img src="./assets/logo.png" alt="" /><p>“Siz sofranızı kurun,<br />mutfağınız bizimle<br />bayram etsin.”</p></div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="footer-brand"><img src="./assets/logo.png" alt="Yemeğim Evimde" /><strong>Tuba ile Evimde Yemek</strong></div>
+    <div><h3>Bizi Arayın</h3><p>0 (5XX) XXX XX XX</p><p>Ankara Çevresi</p></div>
+    <div><h3>Bizi Takip Edin</h3><p>Instagram · Facebook</p></div>
+  </footer>
+
+  <aside class="drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-head"><h2>Sepet</h2><button id="closeCart">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer"><div><span>Toplam</span><strong id="cartTotal">₺0</strong></div><button>Rezervasyonu Tamamla</button></div>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <dialog id="accountDialog"><button class="dialog-close" data-close-dialog>×</button><h2>Tekrar hoş geldiniz</h2><p>Siparişlerinizi ve rezervasyonlarınızı takip edin.</p><form id="accountForm"><label>E-posta<input type="email" required /></label><label>Şifre<input type="password" required minlength="6" /></label><button>Giriş Yap</button></form></dialog>
+
+  <button class="agent-toggle" id="agentToggle" aria-label="Canlı destek">✦</button>
+  <section class="agent-panel" id="agentPanel" aria-hidden="true">
+    <div class="agent-head"><div><b>Tuba ile Evimde Yemek Asistanı</b><small>● Çevrimiçi</small></div><button id="closeAgent">×</button></div>
+    <div class="agent-messages" id="agentMessages"><p>Merhaba! Paketler, menüler veya rezervasyon hakkında yardımcı olabilirim.</p></div>
+    <form id="agentForm" class="agent-form"><input id="agentInput" placeholder="Nasıl yardımcı olayım?" /><button>↑</button></form>
+  </section>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

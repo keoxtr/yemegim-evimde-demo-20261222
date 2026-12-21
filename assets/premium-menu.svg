@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title">
+  <title id="title">Premium Paket Menü</title>
+  <rect width="1200" height="700" fill="#e7dac2"/>
+  <rect x="38" y="38" width="1124" height="624" rx="28" fill="#f8f0e1"/>
+  <g fill="#fff" stroke="#d2bd94" stroke-width="7">
+    <circle cx="200" cy="180" r="120"/><circle cx="600" cy="180" r="120"/><circle cx="1000" cy="180" r="120"/>
+    <circle cx="200" cy="500" r="120"/><circle cx="600" cy="500" r="120"/><circle cx="1000" cy="500" r="120"/>
+  </g>
+  <g>
+    <circle cx="200" cy="180" r="88" fill="#eee1ca"/><g fill="#bc875d"><circle cx="170" cy="160" r="22"/><circle cx="220" cy="180" r="24"/><circle cx="195" cy="220" r="20"/></g>
+    <circle cx="600" cy="180" r="88" fill="#9c5238"/><g fill="#733629"><ellipse cx="560" cy="150" rx="38" ry="23" transform="rotate(-20 560 150)"/><ellipse cx="640" cy="180" rx="38" ry="23" transform="rotate(18 640 180)"/><ellipse cx="590" cy="225" rx="38" ry="23"/></g>
+    <circle cx="1000" cy="180" r="88" fill="#d1ad76"/><g fill="#eee0b7"><circle cx="970" cy="150" r="22"/><circle cx="1030" cy="190" r="24"/><circle cx="985" cy="225" r="20"/></g>
+    <circle cx="200" cy="500" r="88" fill="#eee0ae"/><g fill="#fff1c8"><ellipse cx="165" cy="470" rx="32" ry="11"/><ellipse cx="230" cy="500" rx="35" ry="12"/><ellipse cx="180" cy="540" rx="32" ry="11"/></g>
+    <circle cx="600" cy="500" r="88" fill="#b6bc78"/><g fill="#728249"><ellipse cx="560" cy="470" rx="45" ry="19"/><ellipse cx="630" cy="510" rx="48" ry="20"/><ellipse cx="570" cy="550" rx="42" ry="18"/></g>
+    <circle cx="1000" cy="500" r="88" fill="#dce1c3"/><g fill="#71983f"><circle cx="970" cy="470" r="16"/><circle cx="1025" cy="500" r="18"/></g><g fill="#d94d3b"><circle cx="1000" cy="540" r="14"/></g>
+  </g>
+  <g font-family="Arial,sans-serif" text-anchor="middle" font-weight="700" font-size="18">
+    <rect x="55" y="300" width="290" height="52" rx="26" fill="#59621f"/><text x="200" y="333" fill="#fff">Kremalı Mantar Çorbası</text>
+    <rect x="465" y="300" width="270" height="52" rx="26" fill="#59621f"/><text x="600" y="333" fill="#fff" font-size="17">Soslu Dana Rosto</text>
+    <rect x="855" y="300" width="290" height="52" rx="26" fill="#59621f"/><text x="1000" y="333" fill="#fff" font-size="17">Tavuklu Mantarlı Sote</text>
+    <rect x="70" y="620" width="260" height="52" rx="26" fill="#c58d45"/><text x="200" y="653" fill="#fff">İç Pilav</text>
+    <rect x="480" y="620" width="240" height="52" rx="26" fill="#c58d45"/><text x="600" y="653" fill="#fff">Zeytinyağlı Enginar</text>
+    <rect x="855" y="620" width="290" height="52" rx="26" fill="#c58d45"/><text x="1000" y="653" fill="#fff">Mevsim Salatası</text>
+  </g>
+</svg>

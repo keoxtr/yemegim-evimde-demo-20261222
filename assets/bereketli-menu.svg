@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="title">
+  <title id="title">Bereketli Paket Menü</title>
+  <rect width="1200" height="700" fill="#e9ddc6"/>
+  <rect x="38" y="38" width="1124" height="624" rx="28" fill="#f7efdf"/>
+  <g fill="#fff" stroke="#d5c39d" stroke-width="7">
+    <circle cx="200" cy="180" r="120"/><circle cx="600" cy="180" r="120"/><circle cx="1000" cy="180" r="120"/>
+    <circle cx="200" cy="500" r="120"/><circle cx="600" cy="500" r="120"/><circle cx="1000" cy="500" r="120"/>
+  </g>
+  <g>
+    <circle cx="200" cy="180" r="88" fill="#d69b58"/><circle cx="600" cy="180" r="88" fill="#a45a39"/><circle cx="1000" cy="180" r="88" fill="#d7ad70"/>
+    <g fill="#ead48d"><circle cx="970" cy="150" r="18"/><circle cx="1030" cy="190" r="20"/><circle cx="985" cy="220" r="16"/></g>
+    <circle cx="200" cy="500" r="88" fill="#efe2b8"/><g fill="#fff1c9"><ellipse cx="165" cy="470" rx="32" ry="11"/><ellipse cx="230" cy="500" rx="35" ry="12"/><ellipse cx="180" cy="540" rx="32" ry="11"/></g>
+    <circle cx="600" cy="500" r="88" fill="#90a56a"/><g stroke="#58783a" stroke-width="11" stroke-linecap="round"><path d="M550 470q50 30 100 0"/><path d="M550 510q50 30 100 0"/></g>
+    <circle cx="1000" cy="500" r="88" fill="#dce1c3"/><g fill="#6d963e"><circle cx="970" cy="470" r="16"/><circle cx="1025" cy="500" r="18"/></g><g fill="#d94d3b"><circle cx="1000" cy="540" r="14"/></g>
+  </g>
+  <g font-family="Arial,sans-serif" text-anchor="middle" font-weight="700" font-size="19">
+    <rect x="65" y="300" width="270" height="52" rx="26" fill="#59621f"/><text x="200" y="333" fill="#fff">Tavuk Suyu Çorbası</text>
+    <rect x="485" y="300" width="230" height="52" rx="26" fill="#59621f"/><text x="600" y="333" fill="#fff">Fırında Köfte</text>
+    <rect x="865" y="300" width="270" height="52" rx="26" fill="#59621f"/><text x="1000" y="333" fill="#fff">Tavuklu Mantarlı Sote</text>
+    <rect x="65" y="620" width="270" height="52" rx="26" fill="#c58d45"/><text x="200" y="653" fill="#fff" font-size="18">Şehriyeli Pirinç Pilavı</text>
+    <rect x="485" y="620" width="230" height="52" rx="26" fill="#c58d45"/><text x="600" y="653" fill="#fff">Yaprak Sarma</text>
+    <rect x="865" y="620" width="270" height="52" rx="26" fill="#c58d45"/><text x="1000" y="653" fill="#fff">Mevsim Salatası</text>
+  </g>
+</svg>

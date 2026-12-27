@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex,nofollow" />
+  <title>Yönetim Paneli | Tuba ile Evimde Yemek</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./admin.css" />
+</head>
+<body>
+  <section class="login-screen" id="loginScreen">
+    <form class="login-card" id="loginForm">
+      <div class="login-mark">Y</div>
+      <p class="eyebrow">Yönetim</p>
+      <h1>Panele giriş</h1>
+      <p class="login-note">Yetkili erişimi için kullanıcı adı ve şifreyi girin.</p>
+      <label>Kullanıcı adı<input name="username" autocomplete="username" required /></label>
+      <label>Şifre<input name="password" type="password" autocomplete="current-password" required /></label>
+      <p class="login-error" id="loginError" role="alert"></p>
+      <button type="submit">Giriş Yap</button>
+      <small>Demo giriş: admin / admin123</small>
+    </form>
+  </section>
+
+  <div class="admin-shell" id="adminShell" hidden>
+    <aside class="sidebar">
+      <div class="sidebar-brand"><div>Y</div><span>Tuba ile Evimde<br><b>Yemek</b></span></div>
+      <nav>
+        <button class="nav-item active" data-tab="overview">Genel Bakış</button>
+        <button class="nav-item" data-tab="content">İçerik Yönetimi</button>
+        <button class="nav-item" data-tab="requests">Teklif Talepleri</button>
+        <button class="nav-item" data-tab="analytics">Analitik</button>
+        <button class="nav-item" data-tab="settings">Ayarlar</button>
+      </nav>
+      <a class="view-site" href="../" target="_blank">Siteyi görüntüle ↗</a>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div><p>Yönetim Paneli</p><h1 id="pageTitle">Genel Bakış</h1></div>
+        <div class="top-actions"><span class="status"><i></i> Aktif</span><button id="logoutButton">Çıkış</button></div>
+      </header>
+
+      <section class="tab active" id="tab-overview">
+        <div class="stats">
+          <article><span>Teklif talepleri</span><strong id="requestCount">0</strong><small>Toplam kayıt</small></article>
+          <article><span>Demo hesaplar</span><strong id="accountCount">0</strong><small>Bu cihazda</small></article>
+          <article><span>Bekleyen talepler</span><strong id="pendingCount">0</strong><small>İşlem bekliyor</small></article>
+        </div>
+        <div class="panel"><div class="panel-head"><h2>Son teklif talepleri</h2></div><div id="recentRequests"></div></div>
+      </section>
+
+      <section class="tab" id="tab-content">
+        <div class="panel">
+          <div class="panel-head"><h2>Ana sayfa içerikleri</h2><button class="primary" id="saveContent">Değişiklikleri kaydet</button></div>
+          <form class="content-form" id="contentForm">
+            <label>Hero başlığı<input name="heroTitle" /></label>
+            <label>Hero açıklaması<textarea name="heroDescription" rows="3"></textarea></label>
+            <label>WhatsApp numarası (başında ülke kodu, ör. 905xxxxxxxxx)<input name="whatsapp" /></label>
+            <label>Hizmet bölgesi<input name="serviceArea" /></label>
+          </form>
+        </div>
+      </section>
+
+      <section class="tab" id="tab-requests">
+        <div class="panel">
+          <div class="panel-head"><h2>Teklif talepleri</h2><button id="clearRequests" class="danger">Talepleri temizle</button></div>
+          <div class="table-wrap"><table><thead><tr><th>Müşteri</th><th>Hizmet</th><th>Tarih</th><th>Adres</th><th>Durum</th></tr></thead><tbody id="requestTable"></tbody></table></div>
+        </div>
+      </section>
+
+      <section class="tab" id="tab-analytics">
+        <div class="analytics-head">
+          <div><p>Google Analytics 4</p><h2>Site performansı</h2></div>
+          <div class="ga-config"><input id="gaId" placeholder="G-XXXXXXXXXX" /><button id="saveGa">ID kaydet</button></div>
+        </div>
+        <div class="notice" id="analyticsNotice">GA4 ölçüm ID'si ekleyerek gerçek Google verilerine bağlanabilirsiniz. Bu statik demo alanında gerçek Analytics API verileri otomatik çekilmez.</div>
+        <div class="stats analytics-stats">
+          <article><span>Ziyaretçi</span><strong>—</strong><small>GA4 bağlantısı gerekli</small></article>
+          <article><span>Sayfa görüntüleme</span><strong>—</strong><small>GA4 bağlantısı gerekli</small></article>
+          <article><span>Dönüşüm</span><strong>—</strong><small>GA4 bağlantısı gerekli</small></article>
+        </div>
+      </section>
+
+      <section class="tab" id="tab-settings">
+        <div class="panel">
+          <div class="panel-head"><h2>Güvenlik ve yayın</h2></div>
+          <form class="content-form" id="securityForm">
+            <label>Yeni admin şifresi<input name="password" type="password" minlength="6" /></label>
+            <button type="submit" class="primary">Şifreyi güncelle</button>
+          </form>
+          <p class="warning">Not: Statik sürümde admin şifresi tarayıcıda saklanır ve gerçek sunucu güvenliği sağlamaz. Üretimde sunucu tabanlı kimlik doğrulama kullanılmalıdır.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script type="module" src="./admin.js"></script>
+</body>
+</html>
